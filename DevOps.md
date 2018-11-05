@@ -1,5 +1,3 @@
-# DevOps Documentation
-
 List of guides, tutorials, tips & tricks for tooling & deployment.
 
 ## Shared Hosting
