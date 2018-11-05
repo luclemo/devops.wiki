@@ -1,1 +1,1 @@
-Welcome to the devops wiki!
+List of guides, tutorials, tips & tricks for tooling & deployment.
